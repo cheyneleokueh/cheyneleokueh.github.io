@@ -2,34 +2,32 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Courses — Cheyne Kueh</title>
-<meta name="description" content="Cheyne Kueh — 修課心得，給在選課的學弟妹。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>修課心得 | 郭紹安 Cheyne Kueh</title>
+<meta name="description" content="陽明交大光電系修課心得，依類別、學期搜尋。">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=202611200125">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/theme.js"></script>
 </head>
-<body data-page="courses">
-
-<div id="nav-mount"></div>
-
-<main>
-  <section class="section section-top">
-    <div class="section-inner">
-      <p class="eyebrow reveal">03 · COURSES · 修課心得</p>
-      <h2 class="reveal">修課心得</h2>
-      <p class="section-sub reveal">給在選課的學弟妹 — 盡量以客觀的方式呈現心得與資訊，每學期放假整理一次。</p>
-
-      <div class="term-tabs reveal" id="termTabs" role="tablist"></div>
-      <div id="courseTerms"></div>
-    </div>
-  </section>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html">郭紹安<span>Cheyne Kueh</span></a>
+<nav aria-label="網站"><a href="index.html">首頁</a><a href="blog.html">Blog</a><a href="courses.html" aria-current="page">修課心得</a></nav>
+<button class="chip" id="theme" type="button">深色</button></div></header>
+<main id="main" tabindex="-1">
+<noscript><p class="wrap sec">課程與經歷列表需要開啟 JavaScript。</p></noscript>
+<div class="wrap browse">
+<nav class="rail" id="rail" aria-label="課程類別"></nav>
+<div><h1 class="page">修課心得</h1>
+<div class="tools"><input type="search" id="q" placeholder="搜尋課名、老師、心得" aria-label="搜尋課程"><select id="t" aria-label="學期"><option value="">所有學期</option></select><select id="s" aria-label="排序"><option value="">依類別</option><option value="cool">最涼</option><option value="sweet">最甜</option></select><button class="chip" type="button" id="r" aria-pressed="false">只看有心得</button></div>
+<p class="small muted" id="count" role="status"></p><div id="results"></div></div>
+</div>
 </main>
-
-<div id="footer-mount"></div>
-
-<script src="data.js?v=202611200125"></script>
-<script src="partials.js?v=202611200125"></script>
-<script src="script.js?v=202611200125"></script>
+<footer class="footer"><div class="wrap">© 2026 Cheyne Kueh</div></footer>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/courses.js"></script>
 </body>
 </html>

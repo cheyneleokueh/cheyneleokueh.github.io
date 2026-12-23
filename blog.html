@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Blog | 郭紹安 Cheyne Kueh</title>
+<meta name="description" content="郭紹安的修課心得與學習紀錄，每學期更新。">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html">郭紹安<span>Cheyne Kueh</span></a>
+<nav aria-label="網站"><a href="index.html">首頁</a><a href="blog.html" aria-current="page">Blog</a><a href="courses.html">修課心得</a></nav>
+<button class="chip" id="theme" type="button">深色</button></div></header>
+<main id="main" tabindex="-1">
+<noscript><p class="wrap sec">課程與經歷列表需要開啟 JavaScript。</p></noscript>
+<div class="wrap">
+<section class="sec"><h1>Blog</h1><p class="muted">修課心得、學習紀錄，每學期放假更新。</p></section>
+<section class="sec"><div class="sec-head"><h2>依類別看修課心得</h2><a class="btn" href="courses.html">全部課程</a></div><div class="tiles" id="tiles"></div></section>
+<section class="sec"><h2>文章</h2><ul class="posts" id="posts"></ul></section>
+<section class="sec"><h2>自學：臺大 OCW</h2><ul class="news" id="ocw"></ul></section>
+<section class="sec"><h2>大學任務進度</h2><div class="quests" id="quests"></div><p class="small muted gap-top" id="quest-note"></p></section>
+</div>
+</main>
+<footer class="footer"><div class="wrap">© 2026 Cheyne Kueh</div></footer>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/blog.js"></script>
+</body>
+</html>
