@@ -26,7 +26,8 @@ a{color:inherit}button,input,textarea,select{font:inherit;color:inherit}
 main{display:block}.sec{padding-block:2.5rem}.sec+.sec{border-top:1px solid var(--border)}.sec>h2,.sec-head{margin-bottom:1.25rem}
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem}
 /* home */
-.head{padding-block:3.5rem 2.75rem}
+.banner{display:block;width:100%;height:clamp(13rem,48vh,30rem);object-fit:cover;object-position:75% 45%}
+.head{padding-block:2.5rem 2.75rem}
 .head .role{color:var(--accent);font-weight:600;margin-top:.75rem}.head .chips{margin-top:1.5rem}
 
 .prose{max-width:42em}.prose p+p{margin-top:.9rem}
