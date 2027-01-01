@@ -26,7 +26,7 @@ function courseHtml(c) {
     <header class="d-head"><div><h1>${esc(c.name)}</h1><p class="lede">${esc(c.term)}${c.teacher ? `，${esc(c.teacher)}` : ""}</p>
       <span class="meters">${meter("涼", c.cool)}${meter("甜", c.sweet)}</span></div>${glyph(category)}</header>
     <div class="d-grid"><div class="d-main">
-      ${block("心得", c.review || (c.grade ? "心得待補。" : "這門課還在進行中，學期結束後補上。"))}
+      ${block("心得", c.review || "心得待補。")}
       ${block("授課內容", c.content)}${block("上課方式", c.method)}${block("評分方式", c.grading, gradingBar(c.grading))}</div>
       <aside class="d-side"><dl>${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></aside></div>
     <nav class="pager" aria-label="同類別課程">${link(siblings[at - 1], "上一門")}${link(siblings[at + 1], "下一門")}</nav>`;

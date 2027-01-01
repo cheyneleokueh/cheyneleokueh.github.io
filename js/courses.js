@@ -18,7 +18,7 @@ const cardHtml = (c) => `<a class="card" data-cat="${c.cat}" href="course.html?i
   <div class="card-top"><h3>${esc(c.name)}</h3>${c.grade ? `<span class="grade">${esc(c.grade)}</span>` : ""}</div>
   <span class="small muted">${esc(c.term)}${c.teacher ? `，${esc(c.teacher)}` : ""}</span>
   ${c.cool != null || c.sweet != null ? `<span class="meters">${meter("涼", c.cool)}${meter("甜", c.sweet)}</span>` : ""}
-  <span class="small excerpt${c.review ? "" : " muted"}">${c.review ? esc(c.review) : c.grade ? "心得待補" : "進行中，心得等學期結束"}</span></a>`;
+  <span class="small excerpt${c.review ? "" : " muted"}">${c.review ? esc(c.review) : "心得待補"}</span></a>`;
 
 const cards = (list) => `<div class="cards">${list.map(cardHtml).join("")}</div>`;
 
